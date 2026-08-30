@@ -1,0 +1,12 @@
+{
+    "folders": [
+        {
+            "name": "prox_reporter",
+            "path": "projects/target_apps/ble_examples/prox_reporter"
+        },
+        {
+            "name": "sdk",
+            "path": "sdk"
+        }
+    ]
+}
